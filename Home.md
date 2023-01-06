@@ -1,0 +1,1 @@
+This project is developed using python Kiviy module and concept of module is creating multi type of Application in that i used Android calculator
